@@ -427,3 +427,6 @@ html:has(#about-viewer[open]){overflow:hidden}
   #seek { width: min(15.5vw, 186px); }
 }
 
+
+.intro strong{font-weight:700}
+img,video{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none}
